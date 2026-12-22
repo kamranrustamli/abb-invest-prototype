@@ -1,0 +1,19 @@
+# Publish only the files the site uses; keep backups, sources and unused assets out of the repo.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/styles.css
+!/*.js
+!/assets/
+/assets/*
+!/assets/flags/
+!/assets/fonts/
+!/assets/how/
+!/assets/partners/
+!/assets/hero*.mp4
+!/assets/hero-poster.jpg
+!/assets/visuals/
+/assets/visuals/*
+!/assets/visuals/web/
+.DS_Store
